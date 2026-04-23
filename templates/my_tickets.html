@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Tichetele Mele</h2>
+    <ul>
+        {% for t in tickets %}
+        <li>
+            <strong>{{ t.title }}</strong> - 
+            <a href="/ticket/{{ t.id }}">Vezi detalii</a>
+        </li>
+        {% endfor %}
+    </ul>
+    <br><a href="/dashboard">Înapoi</a>
+</body>
+</html>

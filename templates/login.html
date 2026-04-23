@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AuthX - Login V2</title>
+</head>
+<body>
+    <h2>Autentificare (V2 Securizat)</h2>
+
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        {% for message in messages %}
+          <p style="color: red;">{{ message }}</p>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST">
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+        
+        <label>Parola:</label><br>
+        <input type="password" name="password" required><br><br>
+        
+        <button type="submit">Login</button>
+    </form>
+    <p>Nu ai cont? <a href="/register">Inregistreaza-te</a></p>
+    <p><a href="/forgot-password">Am uitat parola</a></p>
+</body>
+</html>

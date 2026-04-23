@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard V2</title>
+</head>
+<body>
+    <h1>Bine ai venit, {{ email }}!</h1>
+    <p>Acesta este panoul tau de control securizat</p>
+
+    <hr>
+    <h3>Gestiune Tichete</h3>
+    <ul>
+        <li><a href="/create-ticket">Creeaza Tichet Nou</a></li>
+        <li><a href="/my-tickets">Tichetele Mele</a></li>
+    </ul>
+
+    <hr>
+    <form action="/logout">
+        <button type="submit" style="color: red;">Deconectare (Logout)</button>
+    </form>
+</body>
+</html>

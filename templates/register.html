@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AuthX - Register V2</title>
+</head>
+<body>
+    <h2>Creare Cont (V2 Securizat)</h2>
+
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        {% for message in messages %}
+          <p style="color: red;">{{ message }}</p>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST">
+        <label>Email:</label><br>
+        <input type="email" name="email" required placeholder="email@exemplu.com"><br><br>
+        
+        <label>Parola:</label><br>
+        <input type="password" name="password" required><br>
+        <small>Minim 8 caractere pentru securitate.</small><br><br>
+        
+        <button type="submit">Inregistrare</button>
+    </form>
+    <p>Ai deja cont? <a href="/login">Login aici</a></p>
+</body>
+</html>
